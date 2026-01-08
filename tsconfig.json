@@ -1,0 +1,40 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/showroom"
+    },
+    {
+      "path": "./libs/cars"
+    },
+    {
+      "path": "./libs/transactions"
+    },
+    {
+      "path": "./libs/cars/cars"
+    },
+    {
+      "path": "./cars"
+    },
+    {
+      "path": "./cars"
+    },
+    {
+      "path": "./libs/cars"
+    },
+    {
+      "path": "./cars"
+    },
+    {
+      "path": "./lib/cars"
+    },
+    {
+      "path": "./lib/cars"
+    },
+    {
+      "path": "./libs/cars"
+    }
+  ]
+}
