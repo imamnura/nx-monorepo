@@ -4,15 +4,12 @@
     "default": ["{projectRoot}/**/*", "sharedGlobals"],
     "production": [
       "default",
-      "!{projectRoot}/.eslintrc.json",
-      "!{projectRoot}/eslint.config.mjs",
       "!{projectRoot}/**/?(*.)+(spec|test).[jt]s?(x)?(.snap)",
       "!{projectRoot}/tsconfig.spec.json",
       "!{projectRoot}/src/test-setup.[jt]s"
     ],
-    "sharedGlobals": ["{workspaceRoot}/.github/workflows/ci.yml"]
+    "sharedGlobals": []
   },
-  "nxCloudId": "695b31e4b4a6a01cdebe1666",
   "plugins": [
     {
       "plugin": "@nx/js/typescript",
@@ -29,12 +26,6 @@
       }
     },
     {
-      "plugin": "@nx/eslint/plugin",
-      "options": {
-        "targetName": "lint"
-      }
-    },
-    {
       "plugin": "@nx/vite/plugin",
       "options": {
         "buildTargetName": "build",
@@ -47,24 +38,15 @@
         "buildDepsTargetName": "build-deps",
         "watchDepsTargetName": "watch-deps"
       }
-    },
-    {
-      "plugin": "@nx/js/typescript",
-      "include": ["cars/*", "libs/cars/*"],
-      "options": {
-        "typecheck": {
-          "targetName": "typecheck"
-        }
-      },
-      "exclude": ["cars/*", "libs/cars/*"]
     }
   ],
+  "nxCloudId": "695e23c8eb4c9f224d5b5765",
   "generators": {
     "@nx/react": {
       "application": {
         "babel": true,
         "style": "css",
-        "linter": "eslint",
+        "linter": "none",
         "bundler": "vite"
       },
       "component": {
@@ -72,7 +54,7 @@
       },
       "library": {
         "style": "css",
-        "linter": "eslint",
+        "linter": "none",
         "unitTestRunner": "none"
       }
     }

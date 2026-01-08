@@ -3,17 +3,24 @@
     "jsx": "react-jsx",
     "baseUrl": ".",
     "paths": {
-      "@showroom-monorepo/cars": ["libs/cars/src/index.ts"],
-      "@showroom-monorepo/transactions": ["libs/transactions/src/index.ts"]
+      "@org/cars": ["libs/cars/src/index.ts"],
+      "@org/transactions": ["libs/transactions/src/index.ts"]
     },
+    "types": [
+      "vitest/globals",
+      "vitest",
+      "@testing-library/jest-dom",
+      "@testing-library/user-event"
+    ],
+
     "composite": true,
     "declarationMap": true,
     "emitDeclarationOnly": true,
     "importHelpers": true,
     "isolatedModules": true,
     "lib": ["es2022"],
-    "module": "esnext",
-    "moduleResolution": "bundler",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
     "noEmitOnError": true,
     "noFallthroughCasesInSwitch": true,
     "noImplicitOverride": true,
@@ -22,7 +29,6 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    // "customConditions": ["@showroom-monorepo/source"],
-    "types": ["vitest/globals"]
+    "customConditions": ["@org/source"]
   }
 }
