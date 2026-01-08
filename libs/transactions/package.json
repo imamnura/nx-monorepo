@@ -1,5 +1,5 @@
 {
-  "name": "@showroom-monorepo/transactions",
+  "name": "@org/transactions",
   "version": "0.0.1",
   "type": "module",
   "main": "./dist/index.js",
@@ -8,18 +8,11 @@
   "exports": {
     "./package.json": "./package.json",
     ".": {
-      "@showroom-monorepo/source": "./src/index.ts",
+      "@org/source": "./src/index.ts",
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "default": "./dist/index.js"
     }
-  },
-  "devDependencies": {
-    "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.1",
-    "@vitejs/plugin-react": "^5.1.2",
-    "jsdom": "^27.4.0",
-    "vitest": "^4.0.16"
   },
   "nx": {
     "targets": {

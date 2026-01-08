@@ -12,10 +12,6 @@ export default defineConfig(() => ({
       entryRoot: 'src',
       tsconfigPath: path.join(import.meta.dirname, 'tsconfig.lib.json'),
     }),
-    dts({
-      entryRoot: 'src',
-      tsconfigPath: path.join(import.meta.dirname, 'tsconfig.lib.json'),
-    }),
   ],
   // Uncomment this if you are using workers.
   // worker: {
@@ -24,23 +20,24 @@ export default defineConfig(() => ({
   // Configuration for building your library.
   // See: https://vite.dev/guide/build.html#library-mode
   build: {
+    outDir: './dist',
     emptyOutDir: true,
-    transformMixedEsModules: true,
-    entry: 'src/index.ts',
-    name: '@showroom-monorepo/cars',
-    fileName: 'index',
-    formats: ['es' as const],
-    external: ['react', 'react-dom', 'react/jsx-runtime'],
-    transformMixedEsModules: true,
+    reportCompressedSize: true,
+    commonjsOptions: {
+      transformMixedEsModules: true,
+    },
     lib: {
+      // Could also be a dictionary or array of multiple entry points.
       entry: 'src/index.ts',
-      name: '@showroom-monorepo/cars-domain',
+      name: '@org/cars',
       fileName: 'index',
+      // Change this to the formats you want to support.
+      // Don't forget to update your package.json as well.
       formats: ['es' as const],
     },
-    rollupOptions: { external: [] },
-    outDir: './dist',
-    reportCompressedSize: true,
-    commonjsOptions: { transformMixedEsModules: true },
+    rollupOptions: {
+      // External packages that should not be bundled into your library.
+      external: ['react', 'react-dom', 'react/jsx-runtime'],
+    },
   },
 }));

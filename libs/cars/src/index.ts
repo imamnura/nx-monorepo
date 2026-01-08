@@ -1,2 +1,4 @@
-export * from './lib/HomePage.js';
-export * from './lib/types.js'
+export * from './lib/HomePage';
+export * from './lib/types';
+export * from './lib/CarDetailPage';
+export * from './lib/utils';

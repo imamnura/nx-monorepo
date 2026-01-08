@@ -1,7 +1,7 @@
-# @showroom-monorepo/transactions
+# @org/transactions
 
 This library was generated with [Nx](https://nx.dev).
 
 ## Running unit tests
 
-Run `nx test @showroom-monorepo/transactions` to execute the unit tests via [Vitest](https://vitest.dev/).
+Run `nx test @org/transactions` to execute the unit tests via [Vitest](https://vitest.dev/).
