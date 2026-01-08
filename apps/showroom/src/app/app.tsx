@@ -1,7 +1,7 @@
 import { Routes, Route, useNavigate, useParams } from "react-router-dom";
-import { TransactionPage } from '@showroom-monorepo/transactions';
+import { TransactionsPage } from '@org/transactions';
 import { useMemo, useState } from "react";
-import { HomePage, CarDetailPage, getCarById, type Car } from "@showroom-monorepo/cars";
+import { HomePage, CarDetailPage, getCarById, type Car } from "@org/cars";
 
 
 function CarDetailRoute({ onBack, onSelect }: {
@@ -54,7 +54,7 @@ export function App() {
         />
         <Route
           path="/transactions"
-          element={<TransactionPage onBackHome={() => navigate('/')} selectedCar={selectedCarDTO} />}
+          element={<TransactionsPage onBackHome={() => navigate('/')} selectedCar={selectedCarDTO} />}
         />
         <Route
           path="/cars/:id"
